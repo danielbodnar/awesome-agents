@@ -10,7 +10,7 @@
   },
   "keywords": [],
   "devDependencies": {
-    "wrangler": "^4.45.2"
+    "wrangler": "^4.59.1"
   },
   "dependencies": {
     "agents": "^0.2.19",

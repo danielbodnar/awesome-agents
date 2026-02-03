@@ -13,7 +13,7 @@
     "wrangler": "^4.45.2"
   },
   "dependencies": {
-    "agents": "^0.2.19",
+    "agents": "^0.3.8",
     "openai": "^6.7.0"
   }
 }
